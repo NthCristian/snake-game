@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Snake Game</title>
+        <style>
+            * {
+                padding: 0;
+                margin: 0;
+                box-sizing: border-box;
+                font-family:
+                    system-ui,
+                    -apple-system,
+                    BlinkMacSystemFont,
+                    "Segoe UI",
+                    Roboto,
+                    Oxygen,
+                    Ubuntu,
+                    Cantarell,
+                    "Open Sans",
+                    "Helvetica Neue",
+                    sans-serif;
+            }
+
+            body {
+                width: 100vw;
+                height: 100vh;
+                display: flex;
+                justify-content: center;
+                background: linear-gradient(135deg, #0b2b0b, #1d4d1d);
+            }
+
+            header {
+                position: absolute;
+                top: 20px;
+                font-size: 2rem;
+                color: #e6ffe6;
+                text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.4);
+            }
+
+            main {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+
+            #grid {
+                width: 600px;
+                height: 600px;
+                display: flex;
+                flex-wrap: wrap;
+                border-radius: 14px;
+                overflow: hidden;
+                box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+            }
+
+            .cell.terrain {
+                background: #63c963;
+            }
+
+            .apple {
+                background: #63c963;
+                font-size: 1.25rem;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+
+            .apple::after {
+                content: "🍎";
+                backdrop-filter: drop-shadow(4px 4px 10px red);
+                filter: drop-shadow(0px 0px 7px gold);
+            }
+
+            .snake-body {
+                background: #520b8a;
+            }
+
+            .snake-head {
+                background-color: #520b8a;
+                display: flex;
+                justify-content: center;
+            }
+
+            .snake-head::after {
+                content: "👀";
+            }
+        </style>
+    </head>
+    <body>
+        <header>Snake Game</header>
+        <main>
+            <div id="grid"></div>
+        </main>
+        <script src="index.js"></script>
+    </body>
+</html>
