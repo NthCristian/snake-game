@@ -1,3 +1,3 @@
 # Snake game
 
-A simple snake game made in HTML, CSS and JS.
+A simple Snake game built with HTML, CSS, and JavaScript.
